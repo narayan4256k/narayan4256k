@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/53eb66c0-077d-476a-9c6e-ddf81705c814" />
    
 <h1 align="center">👋 Hey, I'm <span style="color:#00BFFF;">Narayan Malvankar</span></h1>
 <h3 align="center">💻 Software Engineer | 🧠 AI Enthusiast | 📊 Trader | 🌐 Web Developer</h3>
@@ -60,11 +61,11 @@
 
 ---
 
-#### 🚀 [Narayan’s Interactive 3D Portfolio](https://www.narayanmalvankar.online/)
+#### 🚀 [Narayan’s Interactive 3D Portfolio](https://www.narayanmalvankar.tech/)
 > ✨ A next-level personal portfolio where tech meets creativity — fully animated in 3D and built to impress.
 
 🧩 **Stack:** React, Vite, Three.js, Tailwind  
-🌐 **Live Demo:** [https://www.narayanmalvankar.online/](https://www.narayanmalvankar.online/)
+🌐 **Live Demo:** [https://www.narayanmalvankar.tech/](https://www.narayanmalvankar.tech/)
 
 ---
 
@@ -102,7 +103,7 @@
   <a href="https://wa.me/918390279723" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
   </a>
-   <a href="https://www.narayanmalvankar.online/" target="_blank">
+   <a href="https://www.narayanmalvankar.tech/" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-dbb540?style=for-the-badge"/>
    </a>
 </p>

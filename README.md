@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/53eb66c0-077d-476a-9c6e-ddf81705c814" />
    
 <h1 align="center">👋 Hey, I'm <span style="color:#00BFFF;">Narayan Malvankar</span></h1>
 <h3 align="center">💻 Software Engineer | 🧠 AI Enthusiast | 📊 Trader | 🌐 Web Developer</h3>

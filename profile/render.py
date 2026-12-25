@@ -183,7 +183,9 @@ def load_stats():
                     years=max(1, (dt.date.today() - dt.date.fromisoformat(u["createdAt"][:10])).days // 365),
                     langs=sorted(((k, v[0], v[1]) for k, v in langs.items()), key=lambda x: -x[1]), sample=False)
     except Exception as e:
-        print(f"  stats: SAMPLE ({type(e).__name__}) — set GITHUB_TOKEN for real data")
+        print(f"  stats: SAMPLE ({type(e).__name__}: {e}) — set GITHUB_TOKEN for real data")
+        if os.environ.get("REQUIRE_LIVE") == "1":
+            raise
         rnd = random.Random(5)
         today = dt.date.today()
         days = []

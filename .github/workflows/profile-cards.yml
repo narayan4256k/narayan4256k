@@ -29,7 +29,8 @@ jobs:
 
       - name: Render cards (live avatar + contribution data)
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          REQUIRE_LIVE: "1"
         run: python profile/render.py
 
       - name: Commit updated cards

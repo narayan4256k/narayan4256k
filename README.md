@@ -1,116 +1,65 @@
-   
-<h1 align="center">👋 Hey, I'm <span style="color:#00BFFF;">Narayan Malvankar</span></h1>
-<h3 align="center">💻 Software Engineer | 🧠 AI Enthusiast | 📊 Trader | 🌐 Web Developer</h3>
-
 <p align="center">
- <img src="https://komarev.com/ghpvc/?username=narayan4256k&label=Profile%20Views&color=8A2BE2&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Focus-AI%20&%20Web%20Dev-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=flat-square" />
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Narayan Malvankar — full-stack & AI engineer" />
 </p>
 
----
-
-### 🧠 About Me  
-
-💫 I’m a passionate **Software Engineer** building intelligent and interactive digital experiences.  
-🚀 I craft **AI-driven web apps** using the latest tools like **Next.js**, **Tailwind**, and **LLM APIs**.  
-🧩 Always curious about **AI voice systems, automation, and real-time app design**.  
-☕ Fueled by coffee, creativity, and curiosity.  
-
----
-
-### ⚙️ Tech Stack  
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,python,java,c,nodejs,docker,git,vercel&theme=dark" />
+  <img src="https://komarev.com/ghpvc/?username=Narayan4256k&label=PROFILE%20VIEWS&color=FF8A3D&style=flat-square" alt="Profile views" />
 </p>
 
-🧰 **Core Skills:**  
-- Frontend: React.js, Next.js, Tailwind CSS, HTML, CSS, JS  
-- Backend: Node.js, Convex, APIs  
-- AI Tools: AssemblyAI, OpenRouter, Vapi AI  
-- Others: Docker, Git, REST APIs, Cloud Deployments  
-
----
-
-### 🚀 Featured Projects  
-
-#### 🎤 [VocalCoachAI – AI Voice-Based Teacher](https://ai-voice-based-teacher.vercel.app/)  
-> 🗣️ Your personal AI voice coach for interviews, communication, and presentation skills.  
-> Engages in real-time voice conversations and gives feedback + notes instantly.  
-
-🧩 **Stack:** Next.js, Tailwind, AssemblyAI, Vapi AI, OpenRouter, Convex  
-🌐 **Live Demo:** [ai-voice-based-teacher.vercel.app](https://ai-voice-based-teacher.vercel.app/)
-
----
-
-#### 🩺 [AI Health & Medical Voice Agent](https://ai-driven-symptom-checker.vercel.app/)  
-> 💬 An AI-powered health assistant that listens, analyzes symptoms, and provides instant advice.  
-
-🧩 **Stack:** Next.js, React, Tailwind, AI APIs, Convex  
-🌐 **Live Demo:** [ai-driven-symptom-checker.vercel.app](https://ai-driven-symptom-checker.vercel.app/)
-
----
-
-#### 🏠 [Home Service Provider Website](https://home-service-provider-alpha.vercel.app/)  
-> 🧹 A modern, responsive web app connecting users with verified home service professionals.  
-
-🧩 **Stack:** React, HTML, CSS, JavaScript, Tailwind  
-🌐 **Live Demo:** [home-service-provider-alpha.vercel.app](https://home-service-provider-alpha.vercel.app/)
-
----
-
-#### 🚀 [Narayan’s Interactive 3D Portfolio](https://www.narayanmalvankar.tech/)
-> ✨ A next-level personal portfolio where tech meets creativity — fully animated in 3D and built to impress.
-
-🧩 **Stack:** React, Vite, Three.js, Tailwind  
-🌐 **Live Demo:** [https://www.narayanmalvankar.tech/](https://www.narayanmalvankar.tech/)
-
----
-
-### 🌟 Hackathon Work  
-
-🧑‍💻 Participated in **INNOQUEST HACKATHON 2025** with two innovative projects:  
-- 🩺 **AI Health and Medical Advisor** (Healthcare Theme)  
-- 🎤 **VocalCoachAI** (Edutech Theme)  
-
-🏆 Team: *UNETHICAL PROGRAMMERS* & *UNETHICAL CODERS*  
-
----
-
-### 📈 Current Focus  
-
-- 🎙️ Building smarter AI voice + real-time interaction apps  
-- ⚙️ Exploring backend integrations & AI agent systems  
-- 💬 Improving AI conversational accuracy  
-- 🌍 Learning and experimenting with LLM APIs  
-
----
-
-### 🌐 Connect with Me  
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/narayan-malvankar-478b8830a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:narayanmalvankar123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/narayan4256k" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://wa.me/918390279723" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
-   <a href="https://www.narayanmalvankar.tech/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-dbb540?style=for-the-badge"/>
-   </a>
+  <img src="./profile/cards/02-about.svg" width="100%" alt="About me, written as code" />
 </p>
 
+<p align="center">
+  <img src="./profile/cards/03-stack.svg" width="100%" alt="Tech stack" />
+</p>
 
----
+<p align="center">
+  <img src="./profile/cards/04-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./profile/cards/04-languages.svg" width="49%" alt="Most used languages" />
+</p>
 
+<p align="center">
+  <img src="./profile/cards/05-streak.svg" width="100%" alt="Contribution streak" />
+</p>
 
-<h3 align="center">💡 “Code it. Ship it. Improve it. Repeat.” 💡</h3>
-<p align="center">✨ Thanks for stopping by! Don’t forget to ⭐ my projects if you vibe with my work 😎</p>
+<p align="center">
+  <img src="./profile/cards/06-contributions.svg" width="100%" alt="Contribution graph — Contribution Tetris" />
+</p>
 
+<p align="center">
+  <img src="./profile/cards/07-activity.svg" width="100%" alt="Contribution activity, last 60 days" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/08-trophies.svg" width="100%" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/09-achievements.svg" width="100%" alt="GitHub achievements" />
+</p>
+
+<p align="center">
+  <img src="./profile/cards/10-coding.svg" width="100%" alt="Engineering impact & portfolio highlights" />
+</p>
+
+<p align="center">
+  <a href="https://www.materepackaging.com/"><img src="./profile/cards/11-repo-1.svg" width="49%" alt="Matere Packaging" /></a>
+  <a href="https://www.travelgleam.in/"><img src="./profile/cards/11-repo-2.svg" width="49%" alt="TravelGleam Wild" /></a>
+  <a href="https://leadequator.live/"><img src="./profile/cards/11-repo-3.svg" width="49%" alt="LeadEquator" /></a>
+  <a href="https://www.rightsignal.social/"><img src="./profile/cards/11-repo-4.svg" width="49%" alt="RightSignal Hub" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:narayanmalvankar123@gmail.com"><img src="./profile/cards/12-link-1-email.svg" width="18.8%" alt="Email" /></a>
+  <a href="https://narayanmalvankar.tech/"><img src="./profile/cards/12-link-2-portfolio.svg" width="18.8%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/narayan-malvankar"><img src="./profile/cards/12-link-3-linkedin.svg" width="18.8%" alt="LinkedIn" /></a>
+  <a href="https://github.com/Narayan4256k"><img src="./profile/cards/12-link-4-github.svg" width="18.8%" alt="GitHub" /></a>
+  <a href="https://x.com/narayan4256"><img src="./profile/cards/12-link-5-x.svg" width="18.8%" alt="X" /></a>
+</p>
+
+<p align="center">
+  <img src="./profile/cards/12-footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>
+
+<!-- Every card is an animated SVG drawn by profile/render.py and refreshed daily by .github/workflows/profile-cards.yml -->
